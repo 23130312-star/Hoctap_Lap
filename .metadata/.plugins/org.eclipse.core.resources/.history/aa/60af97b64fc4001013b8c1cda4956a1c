@@ -1,0 +1,36 @@
+@charset "UTF-8";
+.title {
+    font-size: 22px;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+.tour-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #78C0E0;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+}
+
+.row1 { background: #D1F5E0; }
+.row2 { background: #E8FFF4; }
+
+.price {
+    font-weight: bold;
+    color: green;
+}
+
+.btn-dat {
+    display: inline-block;
+    width: 80px;
+    height: 28px;
+    background-image: url("../images/dattour.png");
+    background-size: cover;
+}

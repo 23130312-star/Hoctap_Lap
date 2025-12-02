@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+<<<<<<< HEAD
+    <wb-module deploy-name="TH_Ca3_bai5b">
+        <wb-resource deploy-path="/" source-path="/src/main/webapp" tag="defaultRootSource"/>
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/src/main/java"/>
+        <property name="context-root" value="TH_Ca3_bai5b"/>
+        <property name="java-output-path" value="/TH_Ca3_bai5b/build/classes"/>
+    </wb-module>
+=======
+        
+    <wb-module deploy-name="TH_Ca3_bai5">
+                
+        <wb-resource deploy-path="/" source-path="/src/main/webapp" tag="defaultRootSource"/>
+                
+        <wb-resource deploy-path="/WEB-INF/classes" source-path="/src/main/java"/>
+                
+        <property name="java-output-path" value="/TH_Ca3_bai5/build/classes"/>
+        <property name="context-root" value="TH_Ca3_bai5"/>
+            
+    </wb-module>
+    
+>>>>>>> 179b7219f83b429aaa5e15162637cca9aca8bf95
+</project-modules>

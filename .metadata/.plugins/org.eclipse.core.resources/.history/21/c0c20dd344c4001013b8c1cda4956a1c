@@ -1,0 +1,47 @@
+package beans;
+
+import java.util.Date;
+
+public class Booking {
+	private long id;
+	private Customer customer;
+	private Date departuteDate;
+	private int noAdults;
+	private int noChildren;
+	private Tour tour;
+
+	public Booking(long id, Customer customer, Date departuteDate, int noAdults, int noChildren, Tour tour) {
+		super();
+		this.id = id;
+		this.customer = customer;
+		this.departuteDate = departuteDate;
+		this.noAdults = noAdults;
+		this.noChildren = noChildren;
+		this.tour = tour;
+	}
+
+	public long getId() {
+		return id;
+	}
+
+	public Customer getCustomer() {
+		return customer;
+	}
+
+	public Date getDepartuteDate() {
+		return departuteDate;
+	}
+
+	public int getNoAdults() {
+		return noAdults;
+	}
+
+	public int getNoChildren() {
+		return noChildren;
+	}
+
+	public Tour getTour() {
+		return tour;
+	}
+
+}

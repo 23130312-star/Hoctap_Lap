@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+    <wb-module deploy-name="On_Tap">
+        <property name="context-root" value="On_Tap"/>
+        <property name="java-output-path" value="/On_Tap/build/classes"/>
+    </wb-module>
+</project-modules>
